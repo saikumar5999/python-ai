@@ -1,0 +1,10 @@
+frontend_fastapi/node_modules/
+node_modules/
+__pycache__/
+myend/
+venv/
+.env
+dist/
+build/
+*.egg-info/
+*.pyc
